@@ -31,6 +31,9 @@
 
 ![Система рюкзака](https://github.com/user-attachments/assets/5c58ff0a-5c54-49e4-914b-190c7b77b3f6)
 
+<img width="1920" height="1080" alt="изображение" src="https://github.com/user-attachments/assets/b69df27a-7b20-4c2c-9209-c233debe4b1b" />
+
+
 ### 3. Персонализация
 - Добавлены **ноги от первого лица** для большей иммерсивности
 
@@ -47,8 +50,18 @@
 ![Выпадение оружия после смерти](https://github.com/user-attachments/assets/46263353-46b8-4cf2-b490-c99874558da1)
 
 ### 6. Кастомное оружие
-- Добавлена кастомная версия **AA12 DZ** (`DeadZone.KFWeap_Shotgun_AA12_DZ`)
+- Добавлены кастомнын версии оружий (`DeadZone.KFWeap_Shotgun_AA12_DZ`)
 - Использование взломанного скина DLC
+  Выбранные скины
+
+KFWeap_Shotgun_MB500_DZ	3415	Emergency Issue MB500 (Mint)
+KFWeap_RocketLauncher_SealSqueal_DZ	8202	Neon RGB Seal Squeal (Mint)
+KFWeap_RocketLauncher_Seeker6_DZ	7849	Vault Vosh Seeker Six (Mint)
+KFWeap_Flame_Flamethrower_DZ	3103	Dragonfire Flamethrower (Mint)
+KFWeap_HRG_Dragonbreath_DZ	9702	Spectre Chroma HRG MegaDragonsbreath (Mint)
+KFWeap_Bow_CompoundBow_DZ	8146	Carbon Compound Bow
+KFWeap_AssaultRifle_FNFal_DZ	7803	Jaeger FNFAL (Mint)
+
 
 ![Кастомный AA12 DZ](https://github.com/user-attachments/assets/62bc87c0-de34-48f4-9adb-a216b5c4eb2c)
 
